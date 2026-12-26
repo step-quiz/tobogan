@@ -1,0 +1,159 @@
+/*
+============================================================================
+PROJECTE: tobogan (Step Quiz, vanilla JS)
+FITXER: css/web.css
+ROL: El que és només de Tobogan: el tauler, la bola i les línies per escriure les
+     funcions.
+DEPENDÈNCIES: css/tokens.css i css/base.css (es carreguen abans).
+============================================================================
+*/
+
+/* ── Portada ───────────────────────────────────────────────────────────── */
+.targes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+.targa {
+    position: relative;
+    min-height: 66px;
+    padding: 10px 30px 10px 12px;
+    border: 1px solid var(--vora);
+    border-radius: var(--radi);
+    background: var(--panell);
+    text-align: left;
+    font-weight: 600;
+    line-height: 1.25;
+    cursor: pointer;
+}
+.targa em {
+    position: absolute;
+    top: 8px;
+    right: 11px;
+    color: var(--primari-fosc);
+    font-style: normal;
+}
+
+/* ── Tauler ────────────────────────────────────────────────────────────── */
+.taulell {
+    padding: 4px;
+}
+.tauler {
+    max-height: 58vh;
+}
+.guia {
+    stroke: var(--t-buit);
+    stroke-width: 0.03;
+}
+.eix {
+    stroke: var(--gris);
+    stroke-width: 0.06;
+}
+.num {
+    fill: var(--text-suau);
+    font-size: 0.5px;
+    text-anchor: middle;
+}
+.corba {
+    fill: none;
+    stroke: var(--blau);
+    stroke-width: 0.14;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.corba.fantasma {
+    stroke: var(--gris);
+    stroke-width: 0.08;
+    stroke-dasharray: 0.25 0.2;
+}
+.trac {
+    fill: none;
+    stroke: var(--taronja);
+    stroke-width: 0.1;
+    stroke-dasharray: 0.02 0.22;
+    stroke-linecap: round;
+}
+.bola {
+    fill: var(--taronja);
+    stroke: var(--taronja-fosc);
+    stroke-width: 0.06;
+}
+.punt .zona,
+.punt .anella {
+    fill: transparent;
+}
+.punt .nucli {
+    fill: var(--panell);
+    stroke: var(--text);
+    stroke-width: 0.1;
+}
+.punt .lletra {
+    fill: var(--text);
+    font-size: 0.72px;
+    font-weight: 700;
+    text-anchor: middle;
+    paint-order: stroke;
+    stroke: var(--t-fons);
+    stroke-width: 0.22;
+    stroke-linejoin: round;
+}
+.punt.triable {
+    cursor: pointer;
+}
+.punt.triable .anella {
+    stroke: var(--primari);
+    stroke-width: 0.06;
+    stroke-dasharray: 0.16 0.12;
+}
+.punt.triat .anella {
+    stroke: var(--primari);
+    stroke-width: 0.16;
+    stroke-dasharray: none;
+}
+.punt.tocat .nucli {
+    fill: var(--verd);
+    stroke: var(--verd-fosc);
+}
+.punt:focus {
+    outline: none;
+}
+.punt:focus-visible .anella {
+    stroke: var(--focus);
+    stroke-width: 0.18;
+}
+
+/* ── Funcions ──────────────────────────────────────────────────────────── */
+.funcio .linia {
+    margin-bottom: 8px;
+    flex-wrap: nowrap;
+}
+.igual {
+    font-size: 1.2em;
+}
+.camp.formula {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+}
+.camp.curt {
+    width: 64px;
+    min-height: 42px;
+}
+.domini {
+    padding-left: 8px;
+    font-size: 0.95em;
+}
+.petit {
+    font-size: 0.88em;
+    color: var(--text-suau);
+}
+.recorda {
+    font-size: 1.12em;
+    font-weight: 600;
+}
+.tecles {
+    grid-template-columns: repeat(7, 1fr);
+}
+.avis p {
+    margin: 0;
+}

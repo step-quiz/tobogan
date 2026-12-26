@@ -1,0 +1,102 @@
+/*
+============================================================================
+PROJECTE: tobogan (Step Quiz, vanilla JS)
+FITXER: css/tokens.css
+ROL: Colors i mides, en mode clar i fosc. La resta dels estils només fan
+     servir aquestes variables. Mateixa paleta que geopla, compas i peces.
+     Contrast del text ≥ 4,5:1.
+DEPENDÈNCIES: cap. Es carrega el primer.
+============================================================================
+*/
+:root {
+    color-scheme: light dark;
+    --text: #1e293b;
+    --text-suau: #475569;
+    --fons: #f8fafc;
+    --panell: #ffffff;
+    --vora: #cbd5e1;
+    --vora-panell: #e2e8f0;
+    --primari: #0f766e;
+    --primari-fosc: #115e59;
+    --primari-clar: #ccfbf1;
+    --sobre-primari: #ffffff;
+    --be: #065f46;
+    --be-fons: #d1fae5;
+    --error: #991b1b;
+    --error-fons: #fee2e2;
+    --info: #1e40af;
+    --info-fons: #dbeafe;
+    --focus: #c2410c;
+
+    /* Taulell */
+    --t-fons: #fffdf7;
+    --t-buit: #ece6d6;
+
+    /* Colors per pintar: clar (farciment), fosc (vora) i ple (línies i fitxes) */
+    --gris-clar: #cbd5e1;
+    --gris-fosc: #94a3b8;
+    --gris: #64748b;
+    --nou-clar: #5eead4;
+    --nou-fosc: #0f766e;
+    --nou: #0f766e;
+    --blau-clar: #60a5fa;
+    --blau-fosc: #1d4ed8;
+    --blau: #2563eb;
+    --taronja-clar: #fdba74;
+    --taronja-fosc: #c2410c;
+    --taronja: #ea580c;
+    --verd-clar: #86efac;
+    --verd-fosc: #15803d;
+    --verd: #15803d;
+    --lila-clar: #d8b4fe;
+    --lila-fosc: #7e22ce;
+    --lila: #9333ea;
+
+    --radi: 10px;
+    --ombra: 0 1px 3px rgba(15, 23, 42, 0.08);
+    --lletra: system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, 'Helvetica Neue', Arial, sans-serif;
+    --lletra-mat: 'STIX Two Text', 'Cambria Math', Cambria, Georgia, 'Times New Roman', serif;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --text: #e2e8f0;
+        --text-suau: #a3b1c6;
+        --fons: #0f172a;
+        --panell: #1e293b;
+        --vora: #64748b;
+        --vora-panell: #334155;
+        --primari: #2dd4bf;
+        --primari-fosc: #5eead4;
+        --primari-clar: #134e4a;
+        --sobre-primari: #042f2e;
+        --be: #a7f3d0;
+        --be-fons: #064e3b;
+        --error: #fecaca;
+        --error-fons: #7f1d1d;
+        --info: #bfdbfe;
+        --info-fons: #1e3a8a;
+        --focus: #fb923c;
+        --t-fons: #17223a;
+        --t-buit: #2b3a55;
+        --gris-clar: #94a3b8;
+        --gris-fosc: #cbd5e1;
+        --gris: #a3b1c6;
+        --nou-clar: #0f766e;
+        --nou-fosc: #5eead4;
+        --nou: #2dd4bf;
+        --blau-clar: #2563eb;
+        --blau-fosc: #bfdbfe;
+        --blau: #60a5fa;
+        --taronja-clar: #ea580c;
+        --taronja-fosc: #fed7aa;
+        --taronja: #fb923c;
+        --verd-clar: #15803d;
+        --verd-fosc: #bbf7d0;
+        --verd: #4ade80;
+        --lila-clar: #7e22ce;
+        --lila-fosc: #e9d5ff;
+        --lila: #c084fc;
+        --ombra: none;
+    }
+}

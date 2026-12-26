@@ -1,0 +1,296 @@
+/*
+============================================================================
+PROJECTE: tobogan (Step Quiz, vanilla JS)
+FITXER: css/base.css
+ROL: Estils comuns de la pàgina: columna única, capçalera, passos, panells,
+     botons, camps, avisos i teclat propi. Mòbil (360 px) sense desplaçament
+     de costat. El que és només d'aquest web va a css/web.css.
+DEPENDÈNCIES: css/tokens.css (es carrega abans).
+============================================================================
+*/
+* {
+    box-sizing: border-box;
+}
+html {
+    -webkit-text-size-adjust: 100%;
+}
+body {
+    margin: 0;
+    font-family: var(--lletra);
+    font-size: 17px;
+    line-height: 1.45;
+    color: var(--text);
+    background: var(--fons);
+}
+button,
+input,
+select {
+    font: inherit;
+    color: inherit;
+}
+[hidden] {
+    display: none !important;
+}
+.sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+}
+h1:focus,
+h2:focus {
+    outline: none;
+}
+
+/* ── Pàgina ────────────────────────────────────────────────────────────── */
+.capcalera {
+    background: var(--panell);
+    border-bottom: 1px solid var(--vora-panell);
+}
+.capcalera .dins {
+    max-width: 640px;
+    min-height: 52px;
+    margin: 0 auto;
+    padding: 4px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+.capcalera .nom {
+    font-weight: 700;
+}
+.principal {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 14px 16px 24px;
+}
+.peu {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 16px 24px;
+    color: var(--text-suau);
+    font-size: 0.82em;
+}
+h1,
+h2 {
+    line-height: 1.25;
+    margin: 0 0 4px;
+    font-size: 1.32em;
+}
+h3 {
+    margin: 16px 0 8px;
+    font-size: 0.95em;
+    color: var(--text-suau);
+}
+p {
+    margin: 0 0 12px;
+}
+i.v {
+    font-family: var(--lletra-mat);
+    font-size: 1.08em;
+    font-style: italic;
+}
+.mat {
+    white-space: nowrap;
+}
+
+/* ── Passos ────────────────────────────────────────────────────────────── */
+.passos {
+    display: flex;
+    gap: 8px;
+    margin: 0 0 14px;
+    padding: 0;
+    list-style: none;
+}
+.passos li {
+    flex: 1;
+}
+.passos button {
+    width: 100%;
+    min-height: 36px;
+    border: 1px solid var(--vora);
+    border-radius: 18px;
+    background: var(--panell);
+    color: var(--text-suau);
+    font-weight: 600;
+    font-size: 0.9em;
+    cursor: pointer;
+}
+.passos button.fet {
+    background: var(--primari-clar);
+    border-color: var(--primari-clar);
+    color: var(--primari-fosc);
+}
+.passos button.ara {
+    background: var(--primari);
+    border-color: var(--primari);
+    color: var(--sobre-primari);
+}
+.passos button.pendent {
+    border-style: dashed;
+    border-color: var(--focus);
+}
+.passos button:disabled {
+    cursor: default;
+}
+
+/* ── Panells i taulell ─────────────────────────────────────────────────── */
+.panell,
+.taulell {
+    border: 1px solid var(--vora-panell);
+    border-radius: var(--radi);
+    background: var(--panell);
+    padding: 10px 12px;
+    margin: 0 0 12px;
+}
+.taulell {
+    background: var(--t-fons);
+    padding: 8px;
+}
+.taulell > svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* ── Botons ────────────────────────────────────────────────────────────── */
+.boto {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 9px 14px;
+    border: 1px solid var(--primari);
+    border-radius: var(--radi);
+    background: var(--primari);
+    color: var(--sobre-primari);
+    font-weight: 600;
+    cursor: pointer;
+}
+.boto.segon {
+    background: var(--panell);
+    color: var(--primari-fosc);
+}
+.boto.segon[aria-pressed='true'] {
+    background: var(--primari-clar);
+}
+.boto.curt {
+    width: auto;
+}
+.boto:disabled {
+    background: var(--vora-panell);
+    border-color: var(--vora-panell);
+    color: var(--text-suau);
+    cursor: default;
+}
+.boto-text {
+    min-height: 44px;
+    padding: 6px 2px;
+    border: 0;
+    background: none;
+    color: var(--primari-fosc);
+    font-weight: 600;
+    font-size: 0.94em;
+    cursor: pointer;
+}
+.dos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.separats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    column-gap: 16px;
+    margin-top: 6px;
+}
+a {
+    color: var(--primari-fosc);
+}
+
+/* ── Camps ─────────────────────────────────────────────────────────────── */
+.linia {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 12px;
+}
+.camp {
+    width: 96px;
+    min-height: 46px;
+    padding: 6px 10px;
+    border: 2px solid var(--vora);
+    border-radius: 8px;
+    background: var(--panell);
+    font-size: 1.15em;
+    font-weight: 600;
+    text-align: center;
+}
+.camp.be {
+    border-color: var(--be);
+    background: var(--be-fons);
+}
+.camp.mal {
+    border-color: var(--error);
+    background: var(--error-fons);
+}
+
+/* ── Avisos ────────────────────────────────────────────────────────────── */
+.avis {
+    border-radius: var(--radi);
+    padding: 10px 13px;
+    margin: 0 0 12px;
+}
+.avis:empty {
+    display: none;
+}
+.avis.be {
+    background: var(--be-fons);
+    color: var(--be);
+}
+.avis.mal {
+    background: var(--error-fons);
+    color: var(--error);
+}
+.avis.info {
+    background: var(--info-fons);
+    color: var(--info);
+}
+
+/* ── Teclat propi ──────────────────────────────────────────────────────── */
+.tecles {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 6px;
+    margin: 0 0 12px;
+}
+.tecles button {
+    min-height: 44px;
+    border: 1px solid var(--vora);
+    border-radius: 8px;
+    background: var(--panell);
+    font-size: 1.08em;
+    font-weight: 600;
+    cursor: pointer;
+}
+.tecles button.v {
+    background: var(--primari-clar);
+    border-color: var(--primari-clar);
+    color: var(--primari-fosc);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
